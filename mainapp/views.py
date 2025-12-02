@@ -47,6 +47,7 @@ def products(request, pk=None):
             category_item = get_object_or_404(ProductCategory, pk=pk)
             products_list = Product.objects.filter(category=category_item).exclude(is_active=False)
         paginator = Paginator(products, 2)
+
         content = {
             'title': 'Продукты',
             'links_menu': links_menu,
