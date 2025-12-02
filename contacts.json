@@ -1,0 +1,20 @@
+[
+        {
+            "city": "Москва",
+            "phone": "+7-888-888-8888",
+            "email": "info@geekshop.ru",
+            "address": "В пределах МКАД"
+        },
+        {
+            "city": "Екатеринбург",
+            "phone": "+7-777-777-7777",
+            "email": "info_ekb@geekshop.ru",
+            "address": "Центр"
+        },
+        {
+            "city": "Владивосток",
+            "phone": "+7-999-999-9999",
+            "email": "info_vl@geekshop.ru",
+            "address": "У берега"
+        }
+    ]

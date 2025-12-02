@@ -1,0 +1,16 @@
+<ul class="menu">
+  <li>
+    <a href="{% url 'main' %}">на сайт</a>
+  </li>
+  <li>
+    <a class="{% if request.resolver_match.url_name == 'user_read' %}active{% endif %}" href="{% url 'adminapp:user_read' %}">пользователи</a>
+  </li>
+  <li>
+    <a class="{% if 'category' in request.resolver_match.url_name or 'product' in request.resolver_match.url_name %}active{% endif %}" href="{% url 'adminapp:category_read' %}">
+      категории
+      {% if category %}
+        : {{ category.name }}
+      {% endif %}
+    </a>
+  </li>
+</ul>
